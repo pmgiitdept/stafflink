@@ -1,0 +1,181 @@
+/* Reset & basic */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fixed Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #007BFF;
+    color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 1000;
+    flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+.navbar .nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* space between back button and title */
+}
+
+.navbar .nav-title {
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.navbar .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0; /* prevent shrinking too much */
+}
+
+.navbar .nav-actions a.logout {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    white-space: nowrap; /* prevent wrapping */
+}
+
+.navbar .nav-actions a.logout i {
+    margin-right: 5px;
+}
+
+.navbar .nav-actions a.logout:hover {
+    color: #ffdddd;
+}
+
+/* Form wrapper */
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 120px 20px 50px; /* top padding for navbar */
+}
+
+/* Form card */
+.form-card {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    width: 500px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.form-card h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.form-card .message {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Input group with icons */
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-group i {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    color: #007BFF;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select,
+.input-group input[type="file"] {
+    width: 100%;
+    padding: 10px 10px 10px 35px; /* space for icon */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+    outline: none;
+}
+
+.input-group input:focus + i,
+.input-group textarea:focus + i,
+.input-group select:focus + i {
+    color: #0056b3;
+}
+
+/* File input customization */
+.input-group input[type="file"] {
+    padding-left: 10px;
+}
+
+.input-group input[type="file"]::file-selector-button {
+    border: none;
+    background-color: #007BFF;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.input-group input[type="file"]::file-selector-button:hover {
+    background-color: #0056b3;
+}
+
+/* Buttons */
+.form-card button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007BFF;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-card button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .form-card {
+        width: 100%;
+        padding: 20px;
+    }
+}

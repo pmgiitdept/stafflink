@@ -1,0 +1,163 @@
+/* admin.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f9f9f9;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #343a40;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.navbar h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #fff;
+}
+
+.navbar .logout {
+    margin: 0;
+    padding: 8px 15px;
+    background-color: #ff4d4d;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.navbar .logout:hover {
+    background-color: #e60000;
+}
+
+/* Center dashboard cards */
+.dashboard-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center; /* Center all cards */
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    position: relative;
+}
+
+.card.employees { background-color: #007BFF; } /* Blue */
+.card.leave { background-color: #28a745; }      /* Green */
+.card.performance { background-color: #ffc107; } /* Yellow */
+.card.recruitment { background-color: #17a2b8; } /* Teal */
+.card.reports { background-color: #6f42c1; }    /* Purple */
+
+/* Icon container */
+.card i {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+.form-container {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center; /* Center forms */
+    margin-top: 40px;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 250px;
+}
+
+input[type=text], select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.logout {
+    margin-top: 40px;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff4d4d;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.logout:hover {
+    background-color: #e60000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashboard-container, .form-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
